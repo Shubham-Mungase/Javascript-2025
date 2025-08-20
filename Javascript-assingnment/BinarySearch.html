@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Binary Search</title>
+</head>
+<body>
+    <script>
+        let array=[3,4,1,6,8,2,9];
+        let n=array.length;
+        let lb=0;
+        let ub=n-1;
+        let mid;
+        let key=6;
+        array.sort();
+        document.write(array)
+        let flg=false;
+      while(lb<=ub)
+      {
+        mid=(lb+ub)/2
+        if(key==array[mid])
+            {
+                 flg=true;
+                 break;
+            }
+        else if(key<array[mid])
+                ub=mid-1
+        else
+            lb=mid+1;
+    }
+    if(flg==true)
+        document.write("<br>Element Present at ",mid+1)
+    else
+         document.write("Element is not Present")
+       
+
+    
+
+    </script>
+   
+</body>
+</html>

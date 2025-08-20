@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+    <!--
+    Author := Shubham Mungase....
+    Addition of two number -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Addition</title>
+
+</head>
+<body>
+    <form action="">
+        Enter First Number : <input type="text" name="txfname" id="txfid"><br>
+        Enter First Number : <input type="text" name="txsname" id="txsid"><br>
+        <button type="button" onclick="addition();">Add</button>
+    </form>
+    <p>Addition = <span id="show"></span></p>
+    <script>
+        function addition(){
+            var num1=  parseInt(document.getElementById("txfid").value);
+            var num2=  parseInt(document.getElementById("txsid").value);
+            document.getElementById("show").innerHTML=num1+num2;
+        }
+    
+    </script>
+</body>
+</html>

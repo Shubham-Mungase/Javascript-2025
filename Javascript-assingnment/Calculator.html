@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+        }
+        .outer{
+            padding: 20px;
+            border: 1px black solid;
+            border-radius: 20px;
+            background-color: black;
+        }
+        div input{
+            height: 35px;
+            width: 193px;
+            border: 1px white solid;
+            border-radius: 20px;
+            margin-bottom: 10px;
+            text-indent: 20px;
+            
+        }
+       
+        div button{
+            height: 50px;
+            width: 50px;
+            text-align: center;
+            margin: 7px;  
+            border-radius: 50%;  
+            border: 1px white solid;
+            font-size: larger;
+            font-weight: bolder;
+            color:black;
+            background-color: rgb(179, 179, 216);
+            cursor: pointer;
+        }
+        button#sub{
+        color: white;
+            background-color: red;
+        }
+        button#div{
+          color: white;
+            background-color: rgb(76, 86, 226);
+        }
+        button#mul{
+            color: white;
+        background-color: rgb(255, 238, 0);
+        }
+        button#add{
+            color: white;
+            background-color: green;
+        }
+        button#clear{
+            background-color: chartreuse;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="outer">
+        <h2 align="center" style="color: white;">Calculator</h2>
+        <div>
+            <input type="text" name="inp" id="inp" >
+            <button onclick="clearDisplay()" id="clear">C</button>
+        </div>
+        <div >
+            <button onclick="appendNumber('7')">7</button>
+            <button onclick="appendNumber('8')">8</button>
+            <button onclick="appendNumber('9')">9</button>
+            <button value="sub" id="sub" onclick="appendOperator('-')">-</button>
+        </div>
+        <div>
+            <button onclick="appendNumber('4')">4</button>
+            <button onclick="appendNumber('5')">5</button>
+            <button onclick="appendNumber('6')">6</button>
+            <button value="mul" id="div" onclick="appendOperator('/')">/</button>
+        </div>
+        <div>
+            <button onclick="appendNumber('1')">1</button>
+            <button onclick="appendNumber('2')">2</button>
+            <button onclick="appendNumber('3')">3</button>
+            <button value="mul" id="mul" onclick="appendOperator('*')">*</button>
+        </div> 
+        <div>
+            <button onclick="appendOperator('.')">.</button>
+            <button onclick="appendNumber('0')">0</button>
+            <button onclick="calculateResult()">=</button>
+            <button value="mul" id="add" onclick="appendOperator('+')">+</button>
+        </div>
+    </div>
+    <script>
+        let expression = '';
+
+        function appendNumber(num) {
+            expression =expression+num;
+            updateDisplay();
+        }
+
+        function appendOperator(op) {
+            expression =expression + ' ' + op + ' ';
+            updateDisplay();
+        }
+
+        function clearDisplay() {
+            expression = '';
+            updateDisplay();
+        }
+
+        function updateDisplay() {
+            document.getElementById('inp').value = expression;
+        }
+
+        function calculateResult() {
+            try {
+                const result = eval(expression);
+                expression = result.toString();
+                updateDisplay();
+            } catch (error) {
+                document.getElementById('inp').value = 'Error';
+                expression = '';
+            }
+        }
+    </script>
+</body>
+</html>

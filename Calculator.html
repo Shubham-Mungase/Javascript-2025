@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <style>
+        body{
+        
+        }
+        .outer{
+            border: 2px solid black;
+            width: fit-content;
+            margin-left:35%;
+            margin-top: 10%;
+            background-color:darkcyan;
+            border-radius: 10px;
+            
+            
+        }
+        .div-flex{
+            display: flex;
+            margin: 10px;
+            justify-content: center;
+
+        }
+        div input{
+            margin: 10px;
+            height: 35px;
+            width:90%;
+            border: 2px solid black;
+            
+        }
+        #numinp{
+            padding: 15px;
+            border: 2px solid black;
+            margin: 2px;
+            height: 30px;
+            width: 30px;
+            text-align: center;
+            border-radius: 50%;
+            font-size: 25px;
+            font-weight: bold;
+            background-color: black;
+            color: white;
+            cursor: pointer;
+        }
+        #numinp:hover{
+            background-color: white;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <div class="outer">
+        <div>
+            <input type="text" id="txbox">
+        </div>
+        <div class="div-flex">
+            <div name="numinp" id="numinp">9</div>
+            <div name="numinp" id="numinp">8</div>
+            <div name="numinp" id="numinp">7</div>
+            <div name="sign" id="numinp">+</div>
+        </div>
+        <div class="div-flex">
+            <div name="numinp" id="numinp">6</div>
+            <div name="numinp" id="numinp">5</div>
+            <div name="numinp" id="numinp">4</div>
+            <div name="sign" id="numinp">-</div>
+        </div>
+        <div class="div-flex">
+            <div name="numinp" id="numinp">3</div>
+            <div name="numinp" id="numinp">2</div>
+            <div name="numinp" id="numinp">1</div>
+            <div name="sign" id="numinp">*</div>
+        </div>
+        <div class="div-flex">
+            <div name="numinp" id="numinp">.</div>
+            <div name="numinp" id="numinp">0</div>
+            <div name="numinp" id="numinp">=</div>
+            <div name="sign" id="numinp">/</div>
+        </div>
+    </div>
+    <script>
+        var num1=document.getElementsByName("numinp").value;
+
+    </script>
+</body>
+</html>

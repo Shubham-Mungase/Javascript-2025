@@ -1,0 +1,21 @@
+<html>
+    <head>
+        <script type="text/javascript">
+            function cal(form1)
+            {
+                var a;
+                a=parseInt(form1.tx.value);
+                form1.txc.value=a*a*a;
+                form1.txs.value=a*a;
+            }
+        </script>
+    </head>
+    <body>
+        <form name="f1">
+            Enter No :<input type="text" name="tx" onblur="cal(this.form)"><br><br>
+            Square :<input type="text" name="txs"><br><br>
+            Cube :<input type="text" name="txc"><br>
+
+        </form>
+    </body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script type="text/javascript">
+            function add()
+            {
+                var a,b,c;
+               a=parseInt(document.getElementById("txfno").value);
+               b=parseInt(document.getElementById("txsno").value);
+               c=a+b;
+               document.getElementById("txres").value=c;
+            }
+            function sub()
+            {
+                var a,b,c;
+               a=parseInt(document.getElementById("txfno").value);
+               b=parseInt(document.getElementById("txsno").value);
+               c=a-b;
+               document.getElementById("txres").value=c;
+            }
+            function mul()
+            {
+                var a,b,c;
+               a=parseInt(document.getElementById("txfno").value);
+               b=parseInt(document.getElementById("txsno").value);
+               c=a*b;
+               document.getElementById("txres").value=c;
+            }
+            function div()
+            {
+                var a,b,c;
+               a=parseInt(document.getElementById("txfno").value);
+               b=parseInt(document.getElementById("txsno").value);
+               c=a/b;
+               document.getElementById("txres").value=c;
+            }
+        </script>
+        
+    </head>
+    <body>
+        <form>
+            Enter first no   : <input type="text" id="txfno" name="txfno"><br><br>
+            Enter second no  : <input type="text" id="txsno" name="txsno"><br><br>
+            Result           : <input type="text" id="txres" name="txres"><br><br>
+            <button type="button" onclick="add();">Addition</button>
+            <button type="button" onclick="sub();">Subtraction</button>
+            <button type="button" onclick="mul();">Multiplication</button>
+            <button type="button" onclick="div();">Division</button>
+        </form>
+    </body>
+   
+</html>

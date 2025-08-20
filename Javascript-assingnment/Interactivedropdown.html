@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Dropdown</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-weight: bolder;
+        }
+        select
+        {
+            height: 30px;
+            width: 200px;
+            border: 1px black solid;
+            border-radius: 20px;
+        }
+        option{
+            height: 30px;
+            font-size: larger;
+            border: 1px black solid;
+            border-radius: 20px;
+        }
+        option:hover{
+            background-color: violet;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>
+            Choose One langage
+        </h1>
+        <select name="dp" id="myDropdown" onchange="display()">
+            <option value="Option1">C</option>
+            <option value="Option2">C++</option>
+            <option value="Option3">Java</option>
+            <option value="Option4">Python</option>
+            <option value="Option5">HTML</option>
+        </select>
+    </div>
+    <script>
+        function display()
+        {
+            var opt=document.getElementById("myDropdown").value;
+
+            switch(opt)
+            {
+                    case 'Option1':
+                    confirm("You Select C langage");
+                    break;
+                    case 'Option2':
+                    confirm("You Select C++ langage");
+                    break;
+                    case 'Option3':
+                    confirm("You Select Java langage");
+                    break;
+                    case 'Option4':
+                    confirm("You Select Python langage");
+                    break;
+                    case 'Option5':
+                    confirm("You Select HTML langage");
+                    break;
+            }
+
+        }
+    </script>
+</body>
+</html>

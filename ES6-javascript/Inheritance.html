@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Student
+        {
+            constructor(name)
+            {
+                this.name=name;
+                this.rno=0;
+
+            }
+            get stuname()
+            {
+                return this.name;
+            }
+            get sturno()
+            {
+                return this.rno;
+            }
+            set stuname(vname)
+            {
+                this.name=vname;
+            }
+            set sturno(vrno)
+            {
+                this.rno=vrno;
+            }
+            show()
+            {
+                console.log("Name="+this.name);
+                console.log("Roll no="+this.rno);
+            }
+
+
+
+        }
+
+        class Course extends Student
+        {
+            constructor()
+            {
+                super("Hello Shubham");
+                this.cname='';
+                this.fee=0;
+
+            }
+            get coursename()
+            {
+                return this.cname;
+            }
+            get fees()
+            {
+                return this.fee;
+            }
+            set coursename(vname)
+            {
+                this.cname=vname;
+            }
+            set fees(vrno)
+            {
+                this.fees=vrno;
+            }
+           
+
+        }
+        const courseobj=new Course();
+        courseobj.cname="Java";
+        courseobj.fee=100;
+        console.log("Course Name="+courseobj.cname);
+        console.log("Fees="+courseobj.fee);
+        console.log("Name="+courseobj.name)
+        courseobj.name="Shubham";
+        courseobj.rno=1;
+        console.log("Name="+courseobj.name)
+        console.log("Roll NO="+courseobj.rno);
+
+    </script>
+</body>
+</html>

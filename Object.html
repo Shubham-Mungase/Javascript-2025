@@ -1,0 +1,26 @@
+<!--
+    Author -Shubham Mungase...
+    prog- Display the info of student using key value pair
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        
+        let student = {rollno:1,name:"Shubham",per:"79.99"}
+        document.write(student,"<br>");
+        document.write(student.rollno ,"<br>");
+        document.write(student["name"],"<br>");
+        for(var v in student)
+    {
+        document.write("<br>",v,"=>",student[v]);
+    }
+    </script>
+</body>
+</html>

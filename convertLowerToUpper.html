@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function upper()
+        {
+            var str=document.getElementById("strid").value;
+
+            document.getElementById("strid").value=str.toUpperCase();
+        }
+        function lower()
+        {
+            var str=document.getElementById("strid").value;
+
+            document.getElementById("strid").value=str.toLowerCase();
+        }
+    </script>
+</head>
+<body>
+    <form action="">
+        Enter String <input type="text" name="strname" id="strid"><br>
+        <input type="radio" name="rdname" id="rdupper" onclick="upper();">Upper
+        <input type="radio" name="rdname" id="rdlower" onclick="lower();">Lower
+    </form>
+</body>
+</html>

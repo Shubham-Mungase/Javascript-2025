@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body
+        {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: large;
+
+        }
+        form{
+            display: flex;
+            margin-left: 30%;
+            border: 2px black solid;
+            width: 600px;
+            border-radius: 20px;
+        }
+        div{
+            padding: 20px;
+            height: fit-content;
+            width: 500px; 
+        }
+        input{
+            width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    margin: 10px;
+
+        }
+        input:focus {
+         border-color: #007bff;
+        }
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 5px;
+    margin-left:10px;
+}
+        button:hover {
+    background-color: #0056b3;
+    }
+    </style>
+</head>
+<body>
+    <script>
+        function validate()
+        {
+            var id=document.getElementById('nameid').value.trim();
+            var email=document.getElementById('emailid').value.trim();
+            var pass=document.getElementById('passid').value.trim();
+            console.log(pass)
+            const emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+            if(!id || !pass || !email)
+        {
+            alert("Please Fill all FORM ELEMENT");
+        }
+        else if(pass.length<6)
+        {
+            alert("Please Enter above 6 digit or below the 10 digit password");
+        }
+        else if (!email.match(emailPattern)) {
+        alert('Please enter a valid email address!');
+         }
+         else
+         confirm("Form is valid")
+
+
+        }
+    </script>
+    <h3 align="center">Validation form</h3>
+    <form>
+        <div>
+            Enter Name :<input type="text" name="name" id="nameid">
+            Enter Email :<input type="email" name="emailname" id="emailid">
+            Enter Password : <input type="password" name="passname" id="passid">
+            <button type="button" onclick="validate()">Submit</button>
+        </div>
+    </form>
+</body>
+</html>

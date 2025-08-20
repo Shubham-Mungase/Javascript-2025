@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <script>
+          var gender;
+         function male()
+            {
+                gender=document.getElementById("rdid1").value;
+                console.log(gender);
+            }
+            function female()
+            {
+                gender=document.getElementById("rdid2").value;
+                console.log(gender);
+            }
+        function addTable(){
+            var rollno=document.getElementById("rollid").value;
+            var name=document.getElementById("stdid").value;
+            var course=document.getElementById("dropid").value;
+         
+           
+            const tableid=document.getElementById("tableid");
+              const row=document.createElement("tr");
+              const col1=document.createElement("td");
+              const col2=document.createElement("td");
+              const col3=document.createElement("td");
+              const col4=document.createElement("td");
+              const col5=document.createElement("td");
+              const but=document.createElement("button");
+              but.id="butid";
+              but.name="butname";
+              but.textContent="Delete Row";
+              but.setAttribute("onclick","removeRow(this)");
+              col1.textContent=rollno;
+              col2.textContent=name;
+              col3.innerHTML=course;
+              col4.innerHTML=gender;
+              col5.appendChild(but);
+              row.appendChild(col1);
+              row.appendChild(col2);
+              row.appendChild(col3);
+              row.appendChild(col4)
+              row.appendChild(col5);
+              tableid.appendChild(row);
+    }
+    function removeRow(but)
+            {
+              const tdele=but.parentNode;
+              const trele=tdele.parentElement;
+              console.log("td="+trele.rowIndex)    
+              trele.remove()
+            }
+    </script>
+
+<style>
+    *{
+        font-family: 'Times New Roman', Times, serif;
+        font-weight: bold;
+    }
+   div.container{
+        border: 2px solid black;        
+        width: 600px;      
+        background-image: linear-gradient(to right, #3f5efb , #fc466b);
+    }
+    form,div#id{
+        display: flex;
+    }
+    input{
+        margin: 20px;
+    }
+    label,select{
+        margin: 20px;
+    }
+    div{
+        margin: 20px;
+    }
+    .but{
+        font-size: large;
+        font-weight: bolder;
+        padding-left: 20px;
+        padding-right: 20px;
+        border: none !important; 
+        height: 30px;
+        background-color:blue;
+    }
+    .but:hover{
+        background-color: white;
+        color: blue;
+    }
+    table{
+        height: auto;
+        width: 600px;
+        border: 1px solid black;
+        border-collapse: collapse;
+    }
+    th,td{
+        border: 1px solid black;
+        text-align: center;
+
+    }
+    tr:nth-child(even){
+        background-color: rgb(190, 178, 178);
+        color: white;
+    }
+    #butid{
+        color: red;
+        background-color: white;
+        border: none;
+    }
+    #butid:hover{
+        color: white;
+        background-color: green;
+    }
+
+
+</style>
+</head>
+<body>
+    <form action="">
+        <div class="container">
+            <label for="">Roll No :</label><input type="text" name="rollname" id="rollid"><br>
+            <label for="">Student Name :</label><input type="text" name="stdname" id="stdid"><br>
+            <select name="dropname" id="dropid">
+                <option value="Java">Java</option>
+                <option value="Python">Python</option>
+                <option value="Node Js">Node Js</option>
+                <option value="JavaScript">JavaScript</option>
+                <option value="Swift">Swift</option>
+                <option value="Go">Go</option>
+            </select><br>
+                <label for="">Gender :</label>
+                 <input type="radio" name="rdname" id="rdid1" value="Male" onclick="male();">Male
+                <input type="radio" name="rdname" id="rdid2" value="Female" onclick="female()">Female
+            <input type="button" name="butname" id="butid2" value="Add" onclick="addTable();" class="but">
+            <input type="reset" name="butname" id="butid1" value="Clear" class="but">
+        </div>
+        <div id="div1">
+            <table id="tableid">
+                <tr>
+                    <th>RollNo</th>
+                    <th>Student Name</th>
+                    <th>Course</th>
+                    <th>Gender</th>
+                    <th>Delete</th>
+                </tr>
+            </table>
+        </div>
+       
+    </form>
+   
+</body>
+</html>

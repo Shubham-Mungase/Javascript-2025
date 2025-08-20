@@ -1,0 +1,23 @@
+<html>
+    <head>
+        <script type="text/javascript">
+            function keyupfun(evt)
+            {
+                alert("key up is="=+evt.keycode);
+                var f1=document.getElementById("form1");
+                f1.style="background-color:red";    
+            }
+            function keydownfun(evt)
+            {
+                alert("key up is="=+evt.keycode);
+                var f1=document.getElementById("form1");
+                f1.style="background-color:blue";    
+            }
+        </script>
+    </head>
+    <body>
+        <form id="form1">
+            Enter Text : <input type="text" name="tx" onkeyup="keyupfun(event)" onkeydown="keydownfun(event)">
+        </form>
+    </body>
+</html>

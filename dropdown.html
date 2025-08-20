@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+    <!--
+    Author := Shubham Mungase
+    prog := display selected element of dropdown list...
+    -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function show(form1)
+        {
+            var str=form1.listname.value;
+            var str1=document.getElementById("listid").value;
+            document.getElementById("show").innerHTML=str;
+        }
+    </script>
+</head>
+<body>
+    <form action="">
+    Select Course <select name="listname" id="listid" >
+        <option>C</option>
+        <option>Cpp</option>
+        <option>Java</option>
+        <option>HTML</option>
+        <option>Python</option>
+        <option>React</option>
+    </select>
+    <input type="button" name="but" id="but" onclick="show(this.form);" value="Show">
+    <h1>Selected Courses :-<br></h1>
+    <div id="show">
+        
+
+    </div>
+    </form>
+</body>
+</html>

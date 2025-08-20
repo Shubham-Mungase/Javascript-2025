@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+    <!--
+    Author -Shubham Mungase...
+    prog- Factorial of a given number...
+    -->
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Factorial</title>
+</head>
+<body>
+    <div>
+        <b>Factorial =</b>
+        <span id="fact"></span>
+    </div>
+    <script>
+        let n=prompt("Enter A Number :");
+        let fact=1;
+        while(n!=0)
+    {
+        fact=fact*n;
+        n--;
+    }
+    document.write("Fact=",fact);
+    document.getElementById("fact").innerHTML=fact;
+    </script>
+</body>
+</html>

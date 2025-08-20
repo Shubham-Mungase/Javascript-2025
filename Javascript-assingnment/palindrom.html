@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+    <!-- Author := Shubham Mungase....
+    palindrom number -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palindrom</title>
+</head>
+<body>
+    <script>
+        const palindrom=()=>{
+           var num=document.getElementById("txid").value;
+           var digit=0;
+            var newnum=parseInt(num.split("").reverse().join("") );
+            num=parseInt(num);
+          if(newnum===num)
+           document.getElementById("show").innerHTML="Number is Palindrom";
+          else
+          document.getElementById("show").innerHTML="Number is Not Palindrom";
+        }
+    </script>
+    <form action="">
+        <input type="text" name="txname" id="txid" placeholder="Enter Number"><br>
+        <input type="button" value="Palindrom" onclick="palindrom();">
+    </form>
+    <p>Palindrom = <span id="show"></span></p>
+</body>
+</html>

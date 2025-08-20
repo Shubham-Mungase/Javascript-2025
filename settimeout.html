@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <p>Count=<span id="id1"></span></p>
+    <script>
+     
+        const mycount=setTimeout(count,1000);
+        let ct=0;
+       
+        function count()
+        {
+            ct=ct+1;
+            document.getElementById("id1").innerHTML=ct;
+        }
+        function myStopFunction()
+        {
+            clearTimeout(count);
+        }
+    </script>
+    <button value="but" onclick="myStopFunction()">ClearInterval</button>
+</body>
+</html>

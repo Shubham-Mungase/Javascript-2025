@@ -1,0 +1,30 @@
+<!--
+    Author -Shubham Mungase...
+    prog - display addition using onclick event
+    -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Addition</title>
+    <script>
+        function add(v1,v2)
+{
+    var a,b,c;
+    a=parseInt(v1);
+    b=parseInt(v2);
+  
+   document.getElementById("addid").value=a+b;
+}
+    </script>
+</head>
+<body>
+    <form action="">
+        <label for="">Enter First No :</label><input type="text" name="fnoname" id="fnoid"><br>
+        <label for="">Enter Second No :</label><input type="text" name="snoname" id="snoid"><br>
+        <label for="">Addition :</label><input type="text" name="addname" id="addid"><br>
+        <button type="button" onclick="add(this.form.fnoid.value,this.form.snoid.value);">Add</button>
+    </form>
+</body>
+</html>

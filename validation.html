@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .error1{
+            color: red;
+        }
+    </style>
+     <script>
+        function validtion(form1)
+        {
+            var str=form1.txuname.value;
+            var flag=true;
+            var errormsg="";
+            if(str.length==0)
+        {
+            errormsg="Enter User name";
+            flag=false;
+        }
+        if(!flag)
+        {
+            document.getElementById("error").innerHTML=errormsg;
+             return flag;
+        }
+        else 
+        {
+            document.getElementById("error").innerHTML="";
+        }
+        str=form1.txp.value;
+        flag=true;
+        var pattern=/((?=.*\d)(?=.*[A-Z])(?=.*[a-z])(?=.*\W))/
+        if(str.length==0)
+        {
+            errormsg="Enter password"
+            flag=false;
+        }
+        else if(str.length<6 || str.length>10)
+        {
+            
+            errormsg="Password Should have 6 to 10 char only";
+            flag=false;
+        }
+        else if(!str.match(pattern))
+        {
+            
+            errormsg="Password should have atleat one digit one uppercase one lower case and one special character";
+            flag=false
+        }
+        if(!flag){
+            document.getElementById("error").innerHTML=errormsg;
+             return flag;
+        }
+        else
+        {
+            document.getElementById("error").innerHTML="";
+        }
+        str=form1.txcontactno.value;
+        flag=true;
+        if(str.length==0)
+        {
+            errormsg="Enter Contact no";
+             flag=false
+        }
+        else if(str.length!=10)
+        {
+            errormsg="Number should have 10 digits";
+            flag=false;
+        }
+        if(!flag){
+            document.getElementById("error").innerHTML=errormsg;
+             return flag;
+        }
+        else
+        {
+            document.getElementById("error").innerHTML="";
+        }
+
+        
+        str = form1.txemail.value;
+        flag=true;
+        if(str.length==0)
+    {
+        errormsg="Enter email id";
+        flag=false;
+    }
+    else if(!(/^\w+([\.-]?)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/.test(str)))
+    {
+        errormsg="Enter valid email id";
+        flag=false;
+    }
+    if(!flag)
+        {
+            document.getElementById("error").innerHTML=errormsg;
+             return flag;
+        }
+        else
+        {
+            document.getElementById("error").innerHTML="";
+        }
+    }
+
+    </script>
+</head>
+<body>
+    
+
+   
+    <div id="error" class="error1"></div>
+    <form action="">
+        Enter Username <input type="text" name="txuname"><br>
+        Enter Password <input type="password" name="txp"><br>
+        Enter Contact No <input type="number" name="txcontactno"><br>
+        Enter Email <input type="email" name="txemail"><br>
+        <input type="button" name="but" value="Check" onclick="return validtion(this.form)">
+    </form>
+</body>
+</html>

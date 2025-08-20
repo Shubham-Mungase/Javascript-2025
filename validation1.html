@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .error1{
+            color: rgba(233, 98, 98, 0.377);
+        }
+    </style>
+     <script>
+        var flagu=false,flagp=false,flagc=false,flage=false;
+        function checkUserName(txuname)
+        {
+            var str=txuname.value;
+            flagu=true;
+            if(str.length==0)
+        {
+            errormsg="Enter User name";
+            flagu=false;
+        }
+        if(!flagu)
+        {
+            document.getElementById("error").innerHTML=errormsg;
+             //return flag;
+        }
+        else 
+        {
+            document.getElementById("error").innerHTML="";
+            flagu =true;
+        }
+
+        }
+        function checkPassword(txp)
+        {
+            var str=txp.value;
+
+            flagp=true;
+            var pattern=/((?=.*\d)(?=.*[A-Z])(?=.*[a-z])(?=.*\W))/
+        if(str.length==0)
+        {
+            errormsg="Enter password"
+            flagp=false;
+        }
+        else if(str.length<6 || str.length>10)
+        {
+            
+            errormsg="Password Should have 6 to 10 char only";
+            flagp=false;
+        }
+        else if(!str.match(pattern))
+        {
+            
+            errormsg="Password should have atleat one digit one uppercase one lower case and one special character";
+            flagp=false
+        }
+        if(!flagp){
+            document.getElementById("error").innerHTML=errormsg;
+            // return flag;
+        }
+        else
+        {
+            document.getElementById("error").innerHTML="";
+            flagp =true;
+        }
+        }
+
+        function checkConatct(txcontactno)
+        {
+            var str=txcontactno.value;
+            flagc=true;
+        if(str.length==0)
+        {
+            errormsg="Enter Contact no";
+             flagc=false
+        }
+        else if(str.length!=10)
+        {
+            errormsg="Number should have 10 digits";
+            flagc=false;
+        }
+        if(!flagc){
+            document.getElementById("error").innerHTML=errormsg;
+             //return flag;
+        }
+        else
+        {
+            document.getElementById("error").innerHTML="";
+            flagc =true;
+        }
+
+        }
+
+        function checkEmail(txemail)
+        {
+            var str=txemail.value;
+            flage=true;
+            if(str.length==0)
+    {
+        errormsg="Enter email id";
+        flage=false;
+    }
+    else if(!(/^\w+([\.-]?)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/.test(str)))
+    {
+        errormsg="Enter valid email id";
+        flage=false;
+    }
+    if(!flage)
+        {
+            document.getElementById("error").innerHTML=errormsg;
+             //return flag;
+        }
+        else
+        {
+            document.getElementById("error").innerHTML="";
+            flage =true;
+        }
+        }
+        function  validation()
+        {
+            if(flagc && flage && flagp && flagu)
+        {
+            return true;
+        }
+        else
+        {
+            return false
+        }
+
+        }
+
+    </script>
+</head>
+<body>
+    
+
+   
+    <div id="error" class="error1"></div>
+    <form action="" onsubmit="return validation()">
+        Enter Username <input type="text" name="txuname" onblur="checkUserName(this);"><br>
+        Enter Password <input type="password" name="txp" onblur="checkPassword(this);"><br>
+        Enter Contact No <input type="number" name="txcontactno" onblur="checkConatct(this);"><br>
+        Enter Email <input type="email" name="txemail" onblur="checkEmail(this);"><br>
+        <input type="submit" name="but" value="Check" >
+    </form>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var windowobj;
+        let arrayobj=new Array();
+        function open1()
+        {
+            windowobj=window.open("www.google.com","","width=500,height=300,top=100,left=100");
+            windowobj.document.write("Wel come");
+            arrayobj.push(windowobj);
+        }
+        
+       
+        // function winclose()
+        // {
+        //     windowobj.close();
+        // }
+         function winmoveTo()
+        {
+         windowobj.moveTo(50,50);
+            
+        }
+    </script>
+    <form action="">
+        <button type="button" onclick="open1()">Open</button>
+        <button type="button" onclick="winmoveTo()">moveTo</button>
+       
+    </form>
+</body>
+</html>

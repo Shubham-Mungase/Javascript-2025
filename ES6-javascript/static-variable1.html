@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Demo
+        {
+            constructor(vname)
+            {
+                this.cname=vname;
+            }
+            show()
+            {
+                //display error
+                Demo.display();
+                console.log("Name=",this.cname);
+            }
+            static display()
+            {
+                console.log("Name=",this.cname);
+            }
+            static display1(x)
+            {
+                //show() error
+                Demo.display()
+                const obj3=new Demo("Full Stack");
+                console.log("Hello",x.cname);
+                console.log("Hello",obj3.cname);
+                obj3.show();
+            }
+
+            
+        }
+        Demo.display();
+        const obj1=new Demo("Shree Genius");
+        const obj2=new Demo("Shree Academy");
+        obj1.show();
+        obj2.show();
+        Demo.display1(obj1);
+    </script>
+</body>
+</html>

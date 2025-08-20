@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function setCookie(cname,cvalue,exdays)
+        {
+            const d=new Date();
+            d.setTime(d.getTime()+(exdays*24*60*60*1000));
+            let expires="expires="+d.toUTCString();
+            document.cookie="ck1=shree;"+expires;
+            console.log("cookie set="+document.cookie);
+        }
+        function getCookie(cname)
+        {
+            var allcookie=document.cookie;
+            console.log(allcookie);
+
+            let name=cname+"=";
+            let decodedCookie=decodeURIComponent(document.cookie);
+            console.log(decodedCookie);
+            let ca=decodedCookie.split(';');
+            for(let i=0;i<ca.length;i++)
+        {
+            let c=ca[i];
+            while(c.charAt(0)==' ')
+        {
+            c=c.substring(1);
+        }
+        if(c.indexOf(name)==0)
+        {
+            console.log("present");
+            var value=c.substring(name.length,c.length);
+            console.log(value);
+        }
+        }
+        return "";
+        }
+    </script>
+    <button type="button" onclick="setCookie('ck1','shree',3)">setCookie</button>
+    <button  type="button" onclick="getCookie('ck1')">getCookie</button>
+</body>
+</html>

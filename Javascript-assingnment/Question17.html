@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f0f0;
+        }
+        
+        .container {
+            text-align: center;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+            background-color: #007bff;
+            color: white;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <script>
+        function clickOne()
+        {
+         alert("Button 1 is clicked");   
+        }
+        function clickTwo()
+        {
+            alert("Button 2 is clicked");  
+        }
+
+    </script> 
+    <div class="container">
+    <form action="">
+        <button type="button" onclick="clickOne()" id="but1">Button1</button>
+        <button type="button" onclick="clickTwo()" id="but2">Button2</button>
+    </form>
+</div>
+</body>
+</html>

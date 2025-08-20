@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function strGenrate()
+        {
+            str=document.getElementById("str").value;
+            str2=document.getElementById("str1").value;
+            let arr=str.split("");
+            let str1=arr[0];
+            document.write( "New String ="+str1+str2+str1);
+        }
+    </script>
+    <form action="">
+      Enter String: <input type="text" name="str" id="str"><br>
+      Enter String: <input type="text" name="str1" id="str1"><br>
+      <button type="button" onclick="strGenrate()">Submit</button>
+    </form>
+</body>
+</html>

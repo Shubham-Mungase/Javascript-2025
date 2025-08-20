@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let matrix1=[[2,3],[4,5]];
+    let matrix2=[[3,5],[6,7]];
+    let res1=[];
+
+// Initialize the result matrix
+for (let i = 0; i < matrix1.length; i++) {
+    res1[i] = []; // Initialize each row of res1
+    for (let j = 0; j < matrix2[0].length; j++) {
+        res1[i][j] = 0; // Initialize each element to 0
+    }
+}
+
+for(let i=0;i<matrix1.length;i++)
+{
+    for(let j=0;j<matrix2.length;j++)
+{
+    for(let k=0;k<matrix1.length;k++)
+{
+    res1[i][j]=res1[i][j]+matrix1[i][k]*matrix2[k][j];
+}
+}
+for(let i=0;i<res1.length;i++)
+{
+   console.log("\t"+res1[i])    
+}
+    }    </script>
+</body>
+</html>

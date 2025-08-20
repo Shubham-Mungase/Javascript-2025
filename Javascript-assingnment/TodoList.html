@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <style>
+        li{
+            list-style-type: none;
+        }
+        form
+        {
+            display: flex;
+            justify-content: center;
+            
+        }
+        div{
+            border: 1px rgb(189, 188, 188) solid;
+            
+            border-radius: 20px;
+            width: 500px;
+            padding: 20px; 
+            display: block;
+        }
+        #list-inp{
+            width: 350px;
+            height: 30px;
+            font-size: larger;
+            border: none;
+            border-radius: 20px;
+            background: transparent;
+            padding: 20px;
+        }
+        input::placeholder{
+            color: rgb(136, 136, 136);
+            padding: 40px;
+            
+        }
+        #but{
+            width: 90px;
+            height: 40px;
+            font-size: larger;
+            border: none;
+            font-weight: bold;
+            color: white;
+            background-color: blue;
+            border-radius: 20px;
+        }
+        ul li{
+            width: 430px;
+            height: 30px;
+            font-size: larger;
+            border: none;
+            border-radius: 20px;
+            background: transparent;
+            padding: 20px;
+            cursor: pointer;
+        }
+        ul li:nth-child(even)
+        {
+            background-color: rgb(18, 156, 211);
+        }
+        #dbut-id{
+            float: right;
+            width: 90px;
+            height: 40px;
+            font-size: larger;
+            border: none;
+            font-weight: bold;
+            color: white;
+            background-color: rgb(255, 0, 0);
+            border-radius: 20px;
+        }
+        .completed {
+    text-decoration: line-through;
+    color: gray; /* Optional: change color */
+}
+    </style>
+</head>
+<body>
+    <form action="">
+       
+        <div>
+
+            <h2 align="center" style="color: rgb(2, 0, 139);">Todo List</h2>
+            <input type="text" name="list-inp" id="list-inp" placeholder="Enter The task">
+            <input type="button" name="but" id="but" onclick="addList()" value="Add">
+            <ul id="add-list"></ul>
+        </div>
+        
+    </form>
+    <script>
+        function addList()
+        {
+            const ele=document.getElementById("list-inp");
+            const ulist=document.getElementById("add-list");
+
+            if(ele.value==='')
+                {
+                    alert("You Have To add Task");
+                }
+            else
+            {
+                const li=document.createElement("li");
+                const dbut=document.createElement("button");
+                dbut.id="dbut-id";
+                dbut.textContent="Delete";
+                dbut.onclick = function() { removeItem(li); };
+                li.onclick=function(){strikeThrough(li);};
+                li.innerHTML=ele.value;
+                ulist.appendChild(li);
+                li.appendChild(dbut);
+            }
+            ele.value="";
+            function removeItem(item)
+            {
+                item.remove();
+            }
+           function strikeThrough(li)
+            {
+              li.classList.toggle('completed');
+              }  
+        }
+    </script>
+</body>
+</html>

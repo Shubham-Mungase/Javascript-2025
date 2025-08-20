@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function convert()
+        {
+            str=document.getElementById("str").value;
+            arr=str.split('')
+            let brr=[]
+            for(let i=0;i<arr.length;i++)
+            {
+            if(arr[i]===arr[i].toLowerCase())
+            {
+                    brr[i]=arr[i].toUpperCase();
+            }
+        else{
+                     brr[i]=arr[i].toLowerCase();
+            }
+            
+        }
+        str2=brr.join('');
+        document.getElementById("showorg").innerHTML="New String ="+str2;
+       
+        }
+        
+        
+
+    </script>
+    <form action="">
+        Enter String : <input type="text" name="str" id="str">
+        <button type="button" onclick="convert()">Submit</button>
+
+    </form>
+    <div id="showorg"></div>
+    <div  id="shownew"></div>
+</body>
+</html>

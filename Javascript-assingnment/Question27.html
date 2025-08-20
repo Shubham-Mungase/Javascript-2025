@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // function display(obj)
+        // {
+        //     document.write("Name ="+obj.name+"<br>");
+        //     document.write("Contact No ="+obj.contactNo+"<br>");
+        //     document.write("Address ="+obj.address+"<br>");
+            
+        // }
+        // let person1={name:"Shubham",contactNo:"7499028133",address:"Nagar"};
+        // let person2={name:"Shrikant",contactNo:"988888888",address:"Nagar"};
+        // person2.display(person1);
+       //    person1.display.call(person2);
+       const Person1 = {
+    Name: "John Doe",
+    ContactNo: "123-456-7890",
+    Address: "123 Main St, Anytown, USA",
+    
+    display: function() {
+        console.log("Name:", this.Name);
+        console.log("Contact Number:", this.ContactNo);
+        console.log("Address:", this.Address);
+    }
+};
+
+const Person2 = {
+    Name: "Jane Smith",
+    ContactNo: "987-654-3210",
+    Address: "456 Elm St, Othertown, USA"
+};
+
+// Using call to display details of Person2
+console.log("Using call:");
+Person1.display.call(Person2);
+
+// Using apply to display details of Person2
+console.log("\nUsing apply:");
+Person1.display.apply(Person2);
+
+// Using bind to create a new function for displaying Person2's details
+console.log("\nUsing bind:");
+const displayPerson2 = Person1.display.bind(Person2);
+displayPerson2();
+
+    </script>
+</body>
+</html>

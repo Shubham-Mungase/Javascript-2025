@@ -1,0 +1,31 @@
+<!--
+    Author -Shubham Mungase...
+    prog- Display the info of student using key value pair and use function
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object</title>
+    <script>
+          let student = {rollno:1,name:"Shubham",per:"79.99",
+
+          show:function()
+          {
+            return "Roll No ="+this.rollno+"Name="+this.name+"Per="+this.per;
+          }
+          };
+
+    </script>
+</head>
+<body>
+    <script>
+      
+        document.write(student,"<br>");
+        document.write(student.rollno ,"<br>");
+        document.write(student["name"],"<br>");
+        document.write("<br>",student.show());
+    </script>
+</body>
+</html>

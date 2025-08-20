@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+    <!-- author := Shubham Mungase
+    search a unique Element -->
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>search</title>
+</head>
+<body>
+    <script>
+       var arr=[1,2,3,4,5,6,7,8,9,10];
+       document.write(arr);
+        function search()
+        {
+            var flag=false;
+         var num=parseInt(document.getElementById("txid").value);
+            for( var i=0;i<arr.length;i++)
+         {
+            if(arr[i]==num)
+         {
+             document.getElementById("show").innerHTML=`Element is present at ${i} `;
+             break;
+         }
+         else{
+            document.getElementById("show").innerHTML=`Element is Not present`;
+         } 
+        }
+         }
+    </script>
+
+    <form action="">
+        Enter The Number To search From 1 to 10 <input type="text" name="txname" id="txid"><br>
+        <button type="button" onclick="search();">Search</button>
+    </form>
+    <span id="show"></span>
+</body>
+</html>

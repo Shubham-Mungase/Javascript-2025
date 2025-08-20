@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+
+    <style>
+        .onmouseover1{
+            background-color: maroon;
+            color: orangered;
+        }
+        .onmouseout1{
+            color: black;
+            background-color: magenta;
+            
+
+        }
+        #tableid{
+            border: 1px solid black;
+            border-collapse: collapse;
+            width: 500px;
+            text-align: center;
+        }
+        th,td{
+            border: 1px solid black;
+        }
+
+    </style>
+    <script>
+        function addcss1(row)
+        {
+            row.classList.remove('onmouseout1');
+            row.classList.add('onmouseover1');
+            //row.classList.toggle("onmouseover1");
+        }
+        function addcss2(row)
+        {
+            row.classList.add('onmouseout1');
+            row.classList.remove('onmouseover1');
+            //row.classList.toggle("onmouseo1");
+        }
+    </script>
+</head>
+<body>
+    
+            <table id="tableid">
+                <tr  class="onmouseout1" onmouseover="addcss1(this);" onmouseout="addcss2(this);">
+                    <th>RollNo</th>
+                    <th>Student Name</th>
+                    <th>Course</th>
+                    <th>Gender</th>
+                   
+                </tr>
+                <tr  class="onmouseout1" onmouseover="addcss1(this);" onmouseout="addcss2(this);">
+                    
+                    <td>1</td>
+                    <td>shubham</td>
+                    <td>Math</td>
+                    <td>Male</td>
+                </tr>
+                <tr  class="onmouseout1" onmouseover="addcss1(this);" onmouseout="addcss2(this);">
+                    
+                    <td>1</td>
+                    <td>shubham</td>
+                    <td>Math</td>
+                    <td>Male</td>
+                </tr>
+
+                <tr  class="onmouseout1" onmouseover="addcss1(this);" onmouseout="addcss2(this);">
+                    
+                    <td>1</td>
+                    <td>shubham</td>
+                    <td>Math</td>
+                    <td>Male</td>
+                </tr>
+
+                <tr  class="onmouseout1" onmouseover="addcss1(this);" onmouseout="addcss2(this);">
+                    
+                    <td>1</td>
+                    <td>shubham</td>
+                    <td>Math</td>
+                    <td>Male</td>
+                </tr>
+
+                <tr  class="onmouseout1" onmouseover="addcss1(this);" onmouseout="addcss2(this);">
+                    
+                    <td>1</td>
+                    <td>shubham</td>
+                    <td>Math</td>
+                    <td>Male</td>
+                </tr>
+
+                <tr  class="onmouseout1" onmouseover="addcss1(this);" onmouseout="addcss2(this);">
+                    
+                    <td>1</td>
+                    <td>shubham</td>
+                    <td>Math</td>
+                    <td>Male</td>
+                </tr>
+                <tr  class="onmouseout1" onmouseover="addcss1(this);" onmouseout="addcss2(this);">
+                    
+                    <td>1</td>
+                    <td>shubham</td>
+                    <td>Math</td>
+                    <td>Male</td>
+                </tr>
+
+                <tr  class="onmouseout1" onmouseover="addcss1(this);" onmouseout="addcss2(this);">
+                    
+                    <td>1</td>
+                    <td>shubham</td>
+                    <td>Math</td>
+                    <td>Male</td>
+                </tr>
+
+                </table>
+      
+</body>
+</html>

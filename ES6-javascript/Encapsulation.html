@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Student
+        {
+            constructor()
+            {
+                this.name='';
+                this.rno=0;
+
+            }
+            get stuname()
+            {
+                return this.name;
+            }
+            get sturno()
+            {
+                return this.rno;
+            }
+            set stuname(vname)
+            {
+                this.name=vname;
+            }
+            set sturno(vrno)
+            {
+                this.rno=vrno;
+            }
+            show()
+            {
+                console.log("Name="+this.name);
+                console.log("Roll no="+this.rno);
+            }
+
+        }
+        const studentobj=new Student();
+        studentobj.name="Shubham";
+        studentobj.rno=1;
+        console.log("Name="+studentobj.name);
+        console.log("Roll No.="+studentobj.rno);
+
+    </script>
+</body>
+</html>

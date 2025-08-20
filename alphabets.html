@@ -1,0 +1,26 @@
+<html>
+    <head>
+        <script type="text/javascript">
+            function cheakaplha(evt1)
+            {
+                var keycode= (evt1.which) ? evt1.which : evt1.keycode;
+
+                if(keycode>=65 && keycode<=90 || keycode>=97 && keycode<=122)
+                    {
+                    return true;
+                    }
+                else
+                {
+                    alert("Only alphabet");
+                    return false;
+                }    
+            }
+        </script>
+    </head>
+    <body>
+        <form>
+            Enter Name : <input type="text" name="txname" placeholder="Enter name" onkeypress="return cheakaplha(event)">
+
+        </form>
+    </body>
+</html>

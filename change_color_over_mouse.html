@@ -1,0 +1,27 @@
+<html>
+    <head>
+        <script type="text/javascript">
+            function show1()
+            {
+                var but=document.getElementById("but1");
+                but.style="background-color:blue";
+            }
+            function show2()
+            {
+                var but=document.getElementById("but2");
+                but.style="background-color:blue";
+
+            }
+            function show(but)
+            {
+                but.style="background-color:red";
+            }
+        </script>
+    </head>
+    <body>
+        <form>
+            <input type="button" name="but" id="but1" onmouseover="show1()" onmouseout="show(this)" value="Button" style="background-color:red">
+            <input type="button" name="but" id="but2" onmouseover="show2()" onmouseout="show(this)" value="Button" style="background-color:red">
+        </form>
+    </body>
+</html>

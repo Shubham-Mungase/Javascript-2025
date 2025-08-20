@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let suits=['Spades','Diamond','Club','Heart'];
+        let values=['1','2','3','4','5','6','7','8','9','10','Jack','Queen','King'];
+        let deck=[];
+        for(var i=0;i<suits.length;i++)
+    {
+        for(var j=0;j<values.length;j++)
+    {
+        let card={value:values[j],suit:suits[i]};
+        deck.push(card);
+    }
+
+    }
+    for(var i=0;i<deck.length;i++)
+    {
+        var j=Math.floor(Math.random()*52);
+        var k=Math.floor(Math.random()*52);
+        let temp=deck[j];
+        deck[j]=deck[k];
+        deck[k]=temp;
+
+
+    }
+    document.write("<br>After Shuffel<br>");
+    for(var i=0;i<deck.length;i++)
+    {
+        document.write(deck[i].value+":"+deck[i].suit+"<br>");
+    }
+    </script>
+    
+</body>
+</html>

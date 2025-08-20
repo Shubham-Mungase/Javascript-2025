@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>onfocus</title>
+    <script>
+        function area(form1)
+        {
+            var r=parseFloat(form1.radname.value);
+            form1.areaname.value=3.14*r*r;
+        }
+    </script>
+</head>
+<body>
+    <form action="">
+        Enter Radius : <input type="text" name="radname" id="radid">
+        <br>
+        Area : <input type="text" name="areaname" id="areaid" onfocus="area(this.form);">
+    </form>
+</body>
+</html>

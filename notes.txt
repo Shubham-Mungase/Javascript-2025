@@ -1,0 +1,10 @@
+Dropdown list :- onBlur, onChange,onFocus
+Text Element && Text Area:-onChange,onFocus,onBlur,onSelect
+Buttons :- onClick,onMouseOver,onMouseOut
+CheckBox && RadioButton :- onClick
+hyperLinks :-onClick,onMouseOver,onMouseOut
+SubmitButton:-onClick
+Form:-onSubmit
+ResetButton :-onClick
+Document :- onLoad,onUnload
+Window :- onLoad,onUnload,onFocus,onBlur

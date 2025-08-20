@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Addition</title>
+</head>
+<body>
+    <script>
+        function add()
+        {
+            var num1=parseInt(document.getElementById("fnoid").value);
+            var num2=parseInt(document.getElementById("snoid").value);
+            var res=0;
+            if(num1==num2)
+            {
+             res=(num1+num2)*3;
+             console.log(res);
+             document.getElementById("display").innerHTML="Triple of their sum="+res;
+            }
+            else
+            {
+                document.getElementById("display").innerHTML="Addition="+(num1+num2); 
+            }
+        }
+    </script>
+    
+    <form action="">
+        Enter First Number<input type="text" name="fnoname" id="fnoid"><br>
+        Enter First Number<input type="text" name="snoname" id="snoid"><br>
+        <button type="button" onclick="add()">Add</button>
+    </form>
+    <div id="display"></div>
+</body>
+</html>

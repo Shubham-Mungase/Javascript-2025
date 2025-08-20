@@ -1,0 +1,47 @@
+<!-- two rd button
+2 text box
+button submit
+circle area and perimeter -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function area()
+        {
+            var r=parseFloat(document.getElementById("txid").value);
+            var r2=Math.pow(r)
+            var res=3.14*r2;
+            document.getElementById("tx2id").value=res;
+        }
+        function perimeter()
+        {
+            var r=parseFloat(document.getElementById("txid").value);
+            var res=2*3.14*r;
+            document.getElementById("tx2id").value=res;
+        }
+        function show()
+        {
+            if(document.getElementById("rdid1").checked)
+            {
+                area();
+            }
+            else(document.getElementById("rdid2").checked)
+                {
+                    perimeter();
+                }
+        }
+    </script>
+</head>
+<body>
+    <form action="">
+        Enter Radius of Circle :<input type="text" name="txname" id="txid" ><br>
+        <input type="radio" name="rdname" id="rdid1" value="area">Area
+        <input type="radio" name="rdname" id="rdid2" value="perimeter">Perimeter <br>
+        Result =<input type="text" name="tx2name" id="tx2id">
+        <input type="button" name="but" id="but" onclick="show();" value="Calculate">
+    </form>
+</body>
+</html>

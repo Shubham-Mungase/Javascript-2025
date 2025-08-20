@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .demo{
+            margin: 30px;
+            color:rebeccapurple;
+            padding: 10px;
+            font-size: 20px;
+        }
+    </style>
+    <script>
+        let divobj;
+        function add()
+        {
+            var divobj=document.getElementById("id1");
+            divobj.style="background-color:pink";
+            textobj=document.createElement("input");
+            textobj.id="tx1";
+            textobj.type="text";
+            textobj.name="tx";
+            textobj.setAttribute("value","Shubham");
+            textobj.setAttribute("class","demo");
+            textobj.setAttribute("onblur","alert(\"focus lost\")");
+            var butobj=document.createElement("button");
+            butobj.id="but1";
+            butobj.name="but1";
+            butobj.value="show";
+            butobj.type="button";
+            butobj.textContent="Show";
+            butobj.setAttribute("onclick","change_color();");
+            butobj.style="background-color:green; width=100px; height:30px";
+
+            divobj.innerHTML=`<div id="newid" style="background-color: red;">
+        <input type="radio" name="rd" id="rd" onclick="change_color();">Yellow
+        <input type="radio" name="rd" id="rd" onclick="change_color();">Blue
+    </div>`;
+    divobj.appendChild(textobj);
+    divobj.appendChild(butobj);
+        }
+        function change_color()
+        {
+            var divobj=document.getElementById("id1");
+            divobj.style="background-color:yellow";
+        }
+        function remove()
+        {
+            var textobj=document.getElementById("tx1");
+            textobj.remove();
+        }
+    </script>
+</head>
+<body>
+    <form action="" id="form1">
+        <div id="id1">
+            welcome to div
+        </div>
+        <input type="button" name="but1" id="" value="add" onclick="add();">
+        <input type="button" name="but1" id="" value="remove" onclick="remove();">
+    </form>
+</body>
+</html>

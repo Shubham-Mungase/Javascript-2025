@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+    <!--
+    Author := Shubham Mungase
+    prog := display multiple selected element of dropdown list...
+    -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function show()
+        {
+            var str=document.getElementById("listid").value;
+            var output="";
+            if(str=="C")
+        {
+            output=output+"<h1>"+str+"</h1>";
+            output=output+"This is a programing Language.. <br>";
+            output=output+"FEE=2000";
+            output=output+`<input type="button" name="but" id="" value="Apply" style="background-color: red;"><br>`;          
+            
+        }
+        if(str=="Cpp")
+        {
+            output= output+"<h1>"+str+"</h1>";
+            output=output+"This is a programing Language.. <br>";
+            output=output+"FEE=2000";
+            output=output+`<input type="button" name="but" id="" value="Apply" style="background-color: red;">`; 
+        }   
+        if(str=="Java")
+        {
+            output= output+"<h1>"+str+"</h1>";
+            output=output+"This is a programing Language.. <br>";
+            output=output+"FEE=2000";
+            output=output+`<input type="button" name="but" id="" value="Apply" style="background-color: red;">`; 
+        }
+        document.getElementById("show").innerHTML=output;
+        }
+    </script>
+</head>
+<body>
+    <form action="">
+    Select Course <select name="listname" id="listid" multiple size="5">
+        <option>C</option>
+        <option>Cpp</option>
+        <option>Java</option>
+        <option>HTML</option>
+        <option>Python</option>
+        <option>React</option>
+
+        
+    </select>
+    <input type="button" name="but" id="but" onclick="show();" value="Show">
+   <div id="show">
+
+   </div>
+    </form>
+</body>
+</html>

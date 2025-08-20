@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function upper()
+        {
+            var str=document.getElementById("strid").value;
+
+            document.getElementById("strid").value=str.toUpperCase();
+        }
+        function lower()
+        {
+            var str=document.getElementById("strid").value;
+
+            document.getElementById("strid").value=str.toLowerCase();
+        }
+        function conv()
+        {
+            var obj=document.getElementsByName("rdname");
+            //console.log(obj);
+            for(var i=0;i<obj.length;i++)
+                {
+                   if(obj[i].checked)
+                   {
+                    if(obj[i].value=="upper")
+                        {
+                            upper();
+                        }
+                    else if(obj[i].value=="lower")
+                    {
+                        lower();
+                    }    
+                }
+                }
+        }
+    </script>
+</head>
+<body>
+    <form action="">
+        Enter String <input type="text" name="strname" id="strid"><br>
+        <input type="radio" name="rdname" id="rdupper" value="upper">Upper
+        <input type="radio" name="rdname" id="rdlower" value="lower">Lower
+        <input type="button" name="conname" id="conid" value="Convert" onclick="conv();">
+    </form>
+</body>
+</html>

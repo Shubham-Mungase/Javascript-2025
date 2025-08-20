@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+    <!-- Author := Shubham Mungase....
+    reverse a string
+    -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>reverse</title>
+</head>
+<body>
+    <form action="">
+
+       Enter String : <input type="text" name="strname" id="strid"><br>
+       <button type="button" onclick="reverseString();">Reverse</button>
+    </form>
+    <p>Reverse String = <span id="show"></span></p>
+
+
+    <script>
+        function reverseString()
+        {
+            var str=document.getElementById("strid").value;
+            var rev= str.split("").reverse().join("");
+            
+        document.getElementById("show").innerHTML=rev;
+        }
+    </script>
+</body>
+</html>

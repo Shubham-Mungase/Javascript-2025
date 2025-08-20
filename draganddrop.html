@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- write js program to implement drag and drop functionality to allow user to reorder items in list-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drag And Drop</title>
+    <style>
+        .drag-list{
+            list-style: none;
+            padding: 2px;
+        }
+        .drag-item{
+            background-color: rebeccapurple;
+            padding: 10px;
+            margin-bottom: 5px;
+            cursor: move;
+        }
+    </style>
+</head>
+<body>
+    <ul class="drag-list" id="list1" ondragstart="handleDragStart(event)" ondragover="handleDragOver(event)" ondrop="handleDragDrop(event)">
+        <li class="drag-item">C</li>
+        <li class="drag-item">CPP</li>
+        <li class="drag-item">HTML</li>
+        <li class="drag-item">JAVA</li>
+        <li class="drag-item">Python</li>
+        <li class="drag-item">PHP</li>
+    </ul>
+    <script>
+        const draglist=document.getElementById("list1");
+        let dragItem=null;
+        draglist.addEventListener("dragstart",handleDragStart);
+        draglist.addEventListener("dragover",handleDragOver);
+        draglist.addEventListener("drop",handleDragDrop);
+        function handleDragStart(event)
+        {
+            dragItem=event.target;
+            event.dataTransfer.effetAllowed='move';
+            event.dataTransfer.setData('text/html',dragItem.innerHTML);
+            
+        }
+    </script>
+</body>
+</html>

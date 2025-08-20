@@ -1,0 +1,23 @@
+[
+    {
+        "name":"Shubhma Mungase",
+        "age":23,
+        "isstudent":true,
+        "cources":["C","CPP","Java"],
+        "address":{
+            "Street":"Balikashram Road",
+            "city":"Ahmednagar"
+        }
+    },
+
+    {
+        "name":"Suhani Mungase",
+        "age":21,
+        "isstudent":true,
+        "cources":["C","CPP","Java"],
+        "address":{
+            "Street":"Sanjivani",
+            "city":"Ahmednagar"
+        }
+    }
+]

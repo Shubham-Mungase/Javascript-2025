@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <script>
+        function show()
+        {
+            let obj=document.getElementsByClassName("demo");
+            for(var i=0;i<obj.length;i++)
+        {
+            console.log("<br> Value="+obj[i].value);
+        }
+        }
+    </script>
+</head>
+<body>
+    <form action="">
+        Enter 1st No <input type="text" name="" id="" class="demo">
+        Enter 2st No <input type="text" name="" id="" class="demo">
+        <button type="button" onclick="show();">Show</button>
+    </form>
+</body>
+</html>

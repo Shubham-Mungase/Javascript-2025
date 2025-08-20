@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function formatDate(date) {
+    const options = { year: 'numeric', month: 'long', day: 'numeric' };
+    document.write(date.toLocaleDateString(undefined, options));
+    return date.toLocaleDateString(undefined, options); // Format: "September 23, 2024"
+}
+
+function formatISO(date) {
+    return date.toISOString().split('T')[0]; // Format: "2024-09-23"
+}
+
+// Today's date
+const today = new Date();
+console.log("Today's Date (Formatted):", formatDate(today));
+console.log("Today's Date (ISO Format):", formatISO(today));
+
+// Date after 5 days
+const dateAfterFiveDays = new Date(today);
+dateAfterFiveDays.setDate(today.getDate() + 5);
+console.log("Date after 5 days (Formatted):", formatDate(dateAfterFiveDays));
+console.log("Date after 5 days (ISO Format):", formatISO(dateAfterFiveDays));
+
+    </script>
+</body>
+</html>

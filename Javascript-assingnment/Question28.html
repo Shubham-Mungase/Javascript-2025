@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    , initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function readInfo(){
+          var id=document.getElementById('eid').value;
+        console.log(id);
+        var name=document.getElementById('enameid').value;
+        var desingnation=document.getElementById('desingnation').value;
+        const emp=new Employee(id,name,desingnation);
+        emp.show()
+        }
+        class Employee
+        {
+            constructor(eid,ename,edesingnation)
+            {
+                this.eid=eid;
+                this.ename=ename;
+                this.edesingnation=edesingnation;
+            }
+           show(){
+            document.write("<br>Emp Id ="+this.eid)
+            document.write("<br>Emp Name ="+this.ename)
+            document.write("<br>Employee Desingnation="+this.edesingnation);
+          }
+          
+        }
+       
+    </script>
+    <form action="">
+        Enter Emp Id : <input type="text" name="eidname" id="eid"><br>
+        Enter Emp Name : <input type="text" name="ename" id="enameid"><br>
+        Enter Emp desingnation : <input type="text" name="desingnation" id="desingnation"><br>
+        <input type="button" name="" id="" value="Submit" onclick="readInfo()">
+    </form>
+</body>
+</html>

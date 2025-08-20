@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        var cindex=0;
+        const images=["image1.webp","image2.webp","image3.webp","image4.webp"]
+        function prevImg()
+        {
+            
+            const img1=document.getElementById("img1");
+            console.log(img1);
+            console.log(cindex);
+            if(cindex==0)
+            cindex=images.length-1;
+            else 
+            cindex=cindex-1;
+        img1.src="../HTML_2024/images/"+images[cindex];
+        }
+        function nextImg()
+        {
+            const img1=document.getElementById("img1");
+            if(cindex==images.length-1)
+            cindex=0;
+            else 
+            cindex=cindex+1;
+        img1.src="../HTML_2024/images/"+images[cindex];
+        }
+
+        function firstImg()
+        {
+            const img1=document.getElementById("img1"); 
+            cindex=0;
+        img1.src="../HTML_2024/images/"+images[cindex];
+        }
+        function lastImg()
+        {
+            const img1=document.getElementById("img1"); 
+            cindex=images.length-1;
+        img1.src="../HTML_2024/images/"+images[cindex];
+        }
+    </script>
+</head>
+<body>
+    <div style="height: 500px; width: 500px;">
+        <img src="../HTML_2024/images/image1.webp" alt="" id="img1" style="height: 500px; width: 500px;">
+    </div>
+    <button onclick="prevImg();">Prev</button>
+    <button onclick="nextImg();">Next</button>
+    <button onclick="firstImg();">First</button>
+    <button onclick="lastImg();">Last</button>
+</body>
+</html>

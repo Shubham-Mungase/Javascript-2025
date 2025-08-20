@@ -1,0 +1,44 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Circle {
+  // Define a class variable using static
+  static PI = 3.14;
+
+constructor(radius) {
+    // Define an instance variable using this
+    this.radius = radius;
+  }
+  // Define an instance method using this
+  getArea() {
+    return Circle.PI * this.radius * this.radius;
+  }
+  // Define a static method using static
+  static isCircle(obj) {
+    return obj instanceof Circle;
+  }
+}
+let circle = new Circle(5);
+// Access the class variable using the class name
+console.log(Circle.PI); // 3.14
+// Access the instance variable using the instance
+console.log(circle.radius); // 5
+// Call the instance method using the instance
+console.log(circle.getArea()); // 78.5
+// Call the static method using the class name
+console.log(Circle.isCircle(circle)); // true
+console.log(Circle.isCircle({})); // false
+    </script>
+</body>
+</html>
+
+
+

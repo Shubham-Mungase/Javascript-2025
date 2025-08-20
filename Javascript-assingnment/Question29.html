@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+         class Employee
+        {
+            constructor(eid,ename,edesingnation)
+            {
+                this.eid=eid;
+                this.ename=ename;
+                this.edesingnation=edesingnation;
+            }
+           show(){
+            document.write("<br>Emp Id ="+this.eid)
+            document.write("<br>Emp Name ="+this.ename)
+            document.write("<br>Employee Desingnation="+this.edesingnation);
+           }
+           
+        }
+        class Manager extends Employee
+        {
+            constructor(eid,ename,edesingnation,insentive,salary)
+            {
+                super(eid,ename,edesingnation)
+                this.insentive=insentive
+                this.salary=salary+insentive
+            }
+            show1()
+            {
+                this.show();
+                document.write("<br>Emp Insentive ="+this.insentive)
+                document.write("<br>Emp Salary ="+this.salary)
+            }
+
+        }
+        const emp=new Manager(1,"Shubham","System engineer",1000,5000)
+        emp.show1();
+    </script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+    <!--
+    Author := Shubham Mungase
+    prog := display multiple selected element of dropdown list...
+    -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function show()
+        {
+            var str="";
+            var obj=document.getElementById("listid");
+            for(var i=0;i<obj.length;i++)
+        {
+            if(obj[i].selected)
+         {
+             str=str+obj[i].value+"<br>";
+         }
+        }
+            document.getElementById("show").innerHTML=str;
+
+            var obj1=document.getElementsByName("listname");
+          //  console.log(obj1);
+            var str1="";
+            for(var i=0;i<obj1[0].length;i++)
+        {
+            if(obj1[0][i].selected)
+        {
+            str1=str1+ obj1[0][i].value+"<br>";
+        }
+        }
+        document.getElementById("show1").innerHTML=str1;
+        }
+    </script>
+</head>
+<body>
+    <form action="">
+    Select Course <select name="listname" id="listid" multiple size="5">
+        <option>C</option>
+        <option>Cpp</option>
+        <option>Java</option>
+        <option>HTML</option>
+        <option>Python</option>
+        <option>React</option>
+    </select>
+    <input type="button" name="but" id="but" onclick="show();" value="Show">
+    <h1>Selected Courses :-<br></h1>
+    <div id="show">
+        
+
+    </div>
+    <div id="show1">
+        
+
+    </div>
+    </form>
+</body>
+</html>

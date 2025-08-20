@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <script>
+        function show()
+        {
+            let obj=document.querySelectorAll("p.demo");
+            for(var i=0;i<obj.length;i++)
+        {
+            console.log("<br> Value="+obj[i].innerHTML);
+        }
+            let obj1=document.querySelectorAll('[name]');
+            for(var i=0;i<obj1.length;i++)
+        {
+            console.log("<br> Value="+obj1[i].value);
+        }
+        let obj2=document.querySelectorAll('[name="txsno"]');
+            for(var i=0;i<obj2.length;i++)
+        {
+            console.log("<br> Value="+obj2[i].value);
+        }
+
+        }
+    </script>
+</head>
+<body>
+    <form action="">
+        <p class="demo">  Enter 1st No <input type="text" name="txfno" id="" >
+        </p>
+       
+            Enter 2st No <input type="text" name="txsno" id="" class="nodemo">
+        
+      
+        <button type="button" onclick="show();">Show</button>
+    </form>
+</body>
+</html>
